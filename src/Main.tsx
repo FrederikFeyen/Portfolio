@@ -1,14 +1,20 @@
-import {FunctionComponent} from 'react'
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+import {NextUIProvider} from '@nextui-org/react'
+import './index.css'
 
-interface MainProps {
 
-}
 
-const Main: FunctionComponent<MainProps> = () => {
-    return (
-        <>
-        </>
-    )
-}
+const root = ReactDOM.createRoot(
+    document.getElementById('root') as HTMLElement,
+)
 
-export default Main
+root.render(
+    <React.StrictMode>
+        <NextUIProvider>
+
+        </NextUIProvider>
+    </React.StrictMode>,
+)
+
+
