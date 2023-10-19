@@ -1,7 +1,11 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import {NextUIProvider} from '@nextui-org/react'
 import './index.css'
+import NavBar from './NavBar.tsx'
+import {BrowserRouter} from 'react-router-dom'
+import Routing from './Routing.tsx'
+
+
 
 
 
@@ -11,9 +15,11 @@ const root = ReactDOM.createRoot(
 
 root.render(
     <React.StrictMode>
-        <NextUIProvider>
+        <BrowserRouter>
 
-        </NextUIProvider>
+        <NavBar/>
+            <Routing/>
+        </BrowserRouter>
     </React.StrictMode>,
 )
 
