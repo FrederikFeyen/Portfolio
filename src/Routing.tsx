@@ -3,6 +3,8 @@ import {Route, Routes} from 'react-router-dom'
 import Home from './Pages/Home.tsx'
 import AboutMe from './Pages/AboutMe.tsx'
 import Projects from './Pages/Projects.tsx'
+import Contact from './Pages/Contact.tsx'
+
 
 
 
@@ -11,7 +13,9 @@ const Routing: FunctionComponent= () => {
   <Routes>
       <Route path={'/'} element={<Home/>} />
       <Route path={'/AboutMe'} element={<AboutMe/>} />
-      <Route path={'/Projects'} element={<Projects/>} />
+    <Route path={'/Projects'} element={<Projects/>} />
+      <Route path={'/Contact'} element={<Contact/>}/>
+
   </Routes>
     )
 }

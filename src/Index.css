@@ -1,3 +1,16 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+    --icon-fill-light: #FFFFFF; /* Light mode fill color */
+    --icon-fill-dark: #000000; /* Dark mode fill color */
+}
+path {
+    fill: var(--icon-fill);
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --icon-fill: var(--icon-fill-dark);
+    }
+}
