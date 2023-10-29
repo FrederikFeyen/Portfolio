@@ -23,6 +23,14 @@ const projectsData = [
         gitUrl: "https://github.com/JensHattas/MTG",
 
     },
+    {
+        id: 3,
+        title: ".Net task tracker",
+        description: "First school project of 2nd year",
+        image: "src/assets/Images/e12867389ec302f749704d6c2cca0f7a.png",
+        tag: ["All", ".Net"],
+        gitUrl: "https://github.com/FrederikFeyen/.Net-project",
+    }
 
 ];
 
@@ -59,6 +67,11 @@ const ProjectsSection = () => {
                     onClick={handleTagChange}
                     name="Web"
                     isSelected={tag === "Web"}
+                />
+                <ProjectTag
+                    onClick={handleTagChange}
+                    name=".Net"
+                    isSelected={tag === ".Net"}
                 />
             </div>
             <ul ref={ref} className="grid md:grid-cols-3 gap-8 md:gap-12">

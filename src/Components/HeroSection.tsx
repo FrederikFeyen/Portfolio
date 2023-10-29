@@ -8,6 +8,15 @@ interface HeroSectionProps {
 }
 
 const HeroSection: FunctionComponent<HeroSectionProps> = ({ showDownloadButton }) => {
+    const downloadFile = () => {
+        const fileUrl= "src/assets/Documents/FeyenFrederik_CV_International.pdf";
+        const link = document.createElement('a');
+        link.href = fileUrl;
+        link.setAttribute('download', 'Frederik-cv.pdf');
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
     return (
         <div className="">
             <div className="grid grid-cols-1 lg:grid-cols-12">
@@ -23,7 +32,7 @@ const HeroSection: FunctionComponent<HeroSectionProps> = ({ showDownloadButton }
                     <p className="text-lg lg:text:xl">Welcome on my portfolio site! Feel free to have a look around and   <NavLink to={"/Contact"} className="underline" >
                         contact me here
                     </NavLink> with any questions. </p>
-                    {showDownloadButton && <Button className="px-6 py-3 rounded-full mr-4 m-4">Download cv</Button>}
+                    {showDownloadButton && <Button className="px-6 py-3 rounded-full mr-4 m-4" onClick={downloadFile}>Download cv</Button>}
                 </div>
                 <div className="col-span-5 place-self-center">
                     <div>

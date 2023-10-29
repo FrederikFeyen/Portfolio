@@ -33,13 +33,14 @@ const AboutSection = () => {
     const [tab, setTab] = useState("skills");
     const [isPending, startTransition] = useTransition();
 
+
     const handleTabChange = (id) => {
         startTransition(() => {
             setTab(id);
         });
     };
 
-    // @ts-ignore
+   
     return (
         <section  id="about">
             <div className="md:grid md:grid-cols-2 gap-8 items-center py-8 px-4 xl:gap-16 sm:py-16 xl:px-16">

@@ -11,6 +11,8 @@ import {Providers} from './Components/providers.tsx'
 
 
 
+
+
 const root = ReactDOM.createRoot(
     document.getElementById('root') as HTMLElement,
 )
@@ -21,7 +23,6 @@ root.render(
             <Providers>
                 <NavBar/>
                 <div  className="flex min-h-screen flex-col container mx-auto p-6">   <Routing/></div>
-
             </Providers>
         </BrowserRouter>
     </React.StrictMode>,
