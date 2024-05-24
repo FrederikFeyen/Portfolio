@@ -30,6 +30,14 @@ const projectsData = [
         image: "src/assets/Images/e12867389ec302f749704d6c2cca0f7a.png",
         tag: ["All", ".Net"],
         gitUrl: "https://github.com/FrederikFeyen/.Net-project",
+    },
+    {
+        id: 4,
+        title: "SEPSI-LAB Website",
+        description: "Internschip project",
+        image: "src/assets/Images/SEPSI.png",
+        tag: ["All", "Web"],
+        gitUrl: "https://github.com/FrederikFeyen/academictest"
     }
 
 ];
