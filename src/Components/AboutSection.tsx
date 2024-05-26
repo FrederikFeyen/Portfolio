@@ -16,6 +16,8 @@ const TAB_DATA = [
                 <li>TypeScript</li>
                 <li>JavaScript</li>
                 <li>React</li>
+                <li>HUGO</li>
+                <li>Markdown</li>
             </ul>
         ),
     },
@@ -24,6 +26,7 @@ const TAB_DATA = [
         id: "education",
         content: (
             <ul className="list-disc pl-2">
+                <li>AP Hogeschool Antwerpen</li>
                 <li>Thomas More Geel</li>
             </ul>
         ),
