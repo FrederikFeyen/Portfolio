@@ -34,14 +34,14 @@ const TAB_DATA = [
 ]
 const AboutSection = () => {
     const [tab, setTab] = useState("skills");
-    const [isPending, startTransition] = useTransition();
+    const [_, startTransition] = useTransition(); 
 
 
-    const handleTabChange = (id) => {
+    const handleTabChange = (id: string) => {
         startTransition(() => {
-            setTab(id);
+          setTab(id);
         });
-    };
+      };
 
 
     return (
@@ -72,7 +72,7 @@ const AboutSection = () => {
 
                     </div>
                     <div className="mt-8">
-                        {TAB_DATA.find((t) => t.id === tab).content}
+                    {TAB_DATA.find((t) => t.id === tab)?.content}
                     </div>
                 </div>
             </div>

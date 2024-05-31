@@ -3,7 +3,14 @@
 import {Link} from '@nextui-org/react'
 
 
-const ProjectCard = ({ imgUrl, title, description, gitUrl }) => {
+interface ProjectCardProps {
+    imgUrl: string;
+    title: string;
+    description: string;
+    gitUrl: string;
+  }
+  
+  const ProjectCard = ({ imgUrl, title, description, gitUrl }: ProjectCardProps) => {
     return (
         <div>
             <div

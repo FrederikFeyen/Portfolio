@@ -47,7 +47,7 @@ const ProjectsSection = () => {
     const ref = useRef(null);
     const isInView = useInView(ref, { once: true });
 
-    const handleTagChange = (newTag) => {
+    const handleTagChange = (newTag: string) => {
         setTag(newTag);
     };
 
