@@ -9,7 +9,7 @@ const projectsData = [
         id: 1,
         title: "Pokemon webscraper",
         description: "Basic puppeteer webscraper of a pokemon tradingcard site.",
-        image: "src/assets/Images/1_qp7yhFTxlyARK2oexqkIzQ.png",
+        image: "src/assets/images/1_qp7yhFTxlyARK2oexqkIzQ.png",
         tag: ["All", "Web"],
         gitUrl: "https://github.com/FrederikFeyen/Pokemon",
 
@@ -18,7 +18,7 @@ const projectsData = [
         id: 2,
         title: "Magic the gathering",
         description: "First year project of a database website.",
-        image: "src/assets/Images/Ch47473rs_EN.png",
+        image: "src/assets/images/Ch47473rs_EN.png",
         tag: ["All", "Web"],
         gitUrl: "https://github.com/JensHattas/MTG",
 
@@ -27,7 +27,7 @@ const projectsData = [
         id: 3,
         title: ".Net task tracker",
         description: "First school project of 2nd year",
-        image: "src/assets/Images/e12867389ec302f749704d6c2cca0f7a.png",
+        image: "src/assets/images/e12867389ec302f749704d6c2cca0f7a.png",
         tag: ["All", ".Net"],
         gitUrl: "https://github.com/FrederikFeyen/.Net-project",
     },
@@ -35,7 +35,7 @@ const projectsData = [
         id: 4,
         title: "SEPSI-LAB Website",
         description: "Internschip project",
-        image: "src/assets/Images/SEPSI.png",
+        image: "src/assets/images/SEPSI.png",
         tag: ["All", "Web"],
         gitUrl: "https://github.com/FrederikFeyen/academictest"
     }

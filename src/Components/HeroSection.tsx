@@ -9,7 +9,7 @@ interface HeroSectionProps {
 
 const HeroSection: FunctionComponent<HeroSectionProps> = ({ showDownloadButton }) => {
     const downloadFile = () => {
-        const fileUrl= "src/assets/Documents/FeyenFrederik_CV_International.pdf";
+        const fileUrl= "src/assets/documents/FeyenFrederik_CV_International.pdf";
         const link = document.createElement('a');
         link.href = fileUrl;
         link.setAttribute('download', 'Frederik-cv.pdf');
@@ -37,7 +37,7 @@ const HeroSection: FunctionComponent<HeroSectionProps> = ({ showDownloadButton }
                 <div className="col-span-5 place-self-center">
                     <div>
                         <Image
-                            src="src/assets/Images/IMG-20230121-WA0029.jpg"
+                            src="src/assets/images/IMG-20230121-WA0029.jpg"
                             alt="My Profile Picture"
                             width={300}
                             height={300}
