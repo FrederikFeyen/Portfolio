@@ -32,6 +32,18 @@ const TAB_DATA = [
             </ul>
         ),
     },
+    {
+        title: "Personal",
+        id: "personal",
+        content: (
+            <ul className="list-disc pl-2">
+                <li>Guitar playing</li>
+                <li>Computer gaming</li>
+                <li>Fitness</li>
+            </ul>
+        ),
+
+        },
 ]
 const AboutSection = () => {
     const [tab, setTab] = useState("skills");
@@ -53,7 +65,7 @@ const AboutSection = () => {
                     <h2 className="text-4xl font-bold mb-4">About Me</h2>
                     <p className="text-base lg:text-lg">
                         I am a student at Thomas More in Geel, Belgium. I have a great interest in full stack programming. I have experience with C#, SQL, Javascript,
-                        Typescript, HTML/CSS, Node.js and Git. I Enjoy working in teams and collaborating with others.
+                        Typescript, HTML/CSS, Node.js and Git. I enjoy working in teams and collaborating with others.
                     </p>
                     <div className="flex flex-row justify-start mt-8">
                         <TabButton
@@ -70,6 +82,14 @@ const AboutSection = () => {
                             {" "}
                             Education{" "}
                         </TabButton>
+                        <TabButton
+                            selectTab={() => handleTabChange("personal")}
+                            active={tab === "personal"}
+                        >
+                            {" "}
+                            Personal{" "}
+                        </TabButton>
+        
 
                     </div>
                     <div className="mt-8">

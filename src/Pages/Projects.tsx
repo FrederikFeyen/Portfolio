@@ -38,7 +38,7 @@ const projectsData = [
     {
         id: 4,
         title: "SEPSI-LAB Website",
-        description: "Internschip project",
+        description: "Internship project",
         image: SEPSI,
         tag: ["All", "Web"],
         gitUrl: "https://github.com/FrederikFeyen/academictest"
