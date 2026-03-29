@@ -37,9 +37,19 @@ const TAB_DATA = [
         id: "personal",
         content: (
             <ul className="list-disc pl-2">
-                <li>Guitar playing</li>
-                <li>Computer gaming</li>
-                <li>Fitness</li>
+                <li>Music listening and playing</li>
+                <li>Staying fit and healthy</li>
+            </ul>
+        ),
+
+        },
+            {
+        title: "Future",
+        id: "future",
+        content: (
+            <ul className="list-disc pl-2">
+                <li>Working abroad</li>
+                <li>Potential master education / research into AI</li>
             </ul>
         ),
 
@@ -64,8 +74,7 @@ const AboutSection = () => {
                 <div className="mt-4 md:mt-0 text-left flex flex-col h-full">
                     <h2 className="text-4xl font-bold mb-4">About Me</h2>
                     <p className="text-base lg:text-lg">
-                        I am a student at Thomas More in Geel, Belgium. I have a great interest in full stack programming. I have experience with C#, SQL, Javascript,
-                        Typescript, HTML/CSS, Node.js and Git. I enjoy working in teams and collaborating with others.
+                        I am a student at Thomas More in Geel, Belgium. I have a great interest in full stack programming. Choosing to further my studies into AI after graduating as a programmer was a natural follow up that aligned well with my interests in the future of IT.
                     </p>
                     <div className="flex flex-row justify-start mt-8">
                         <TabButton
@@ -89,7 +98,13 @@ const AboutSection = () => {
                             {" "}
                             Personal{" "}
                         </TabButton>
-        
+                        <TabButton
+                            selectTab={() => handleTabChange("future")}
+                            active={tab === " future"}
+                        >
+                            {" "}
+                            Future{" "}
+                        </TabButton>
 
                     </div>
                     <div className="mt-8">

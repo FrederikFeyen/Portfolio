@@ -10,6 +10,6 @@ export default defineConfig({
   },
   plugins: [react()],
   assetsInclude: [
-    'src//images/**', 'src//documents/**',
+    'src/assets/Images/**', 'src/assets/Documents/**',
   ],
 })

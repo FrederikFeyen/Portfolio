@@ -4,6 +4,7 @@ import Home from './Pages/Home.tsx'
 import AboutMe from './Pages/AboutMe.tsx'
 import Projects from './Pages/Projects.tsx'
 import Contact from './Pages/Contact.tsx'
+import ViewCV from './Pages/ViewCV.tsx'
 
 
 
@@ -15,6 +16,7 @@ const Routing: FunctionComponent= () => {
       <Route path={'/AboutMe'} element={<AboutMe/>} />
     <Route path={'/Projects'} element={<Projects/>} />
       <Route path={'/Contact'} element={<Contact/>}/>
+      <Route path={'/ViewCV'} element={<ViewCV/>}/>
 
   </Routes>
     )

@@ -3,7 +3,7 @@ import { TypeAnimation } from 'react-type-animation';
 import { Button, Image } from '@nextui-org/react';
 import { NavLink } from 'react-router-dom';
 import profilePhoto from '../assets/images/IMG-20230121-WA0029.jpg';
-import CV from '../assets/documents/FeyenFrederik_CV_International.pdf';
+import CV from '../assets/Documents/FeyenFrederik_CV_International.pdf';
 
 interface HeroSectionProps {
     showDownloadButton?: boolean;
@@ -18,7 +18,7 @@ const HeroSection: FunctionComponent<HeroSectionProps> = ({ showDownloadButton }
             try {
                 const link = document.createElement('a');
                 link.href = cvFile;
-                link.setAttribute('download', 'Frederik-cv.pdf');
+                link.setAttribute('download', 'CV_Frederik_Feyen.pdf');
                 document.body.appendChild(link);
                 link.click();
                 document.body.removeChild(link);
@@ -45,7 +45,14 @@ const HeroSection: FunctionComponent<HeroSectionProps> = ({ showDownloadButton }
                     <p className="text-lg lg:text:xl">Welcome on my portfolio site! Feel free to have a look around and <NavLink to={"/Contact"} className="underline">
                         contact me here
                     </NavLink> with any questions. </p>
-                    {showDownloadButton && <Button className="px-6 py-3 rounded-full mr-4 m-4" onClick={downloadFile}>Download cv</Button>}
+                    {showDownloadButton && (
+                        <div className="flex flex-row flex-wrap justify-center">
+                            <Button className="px-6 py-3 rounded-full m-2" onClick={downloadFile}>Download CV</Button>
+                            <NavLink to="/ViewCV">
+                                <Button className="px-6 py-3 rounded-full m-2">View CV</Button>
+                            </NavLink>
+                        </div>
+                    )}
                 </div>
                 <div className="col-span-5 place-self-center">
                     <div>
