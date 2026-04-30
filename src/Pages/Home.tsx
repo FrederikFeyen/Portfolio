@@ -12,7 +12,7 @@ interface HomeProps {
 const Home: FunctionComponent<HomeProps> = () => {
     return (
         <div>
-            <HeroSection/>
+            <HeroSection isHomePage={true}/>
         </div>
 
     );

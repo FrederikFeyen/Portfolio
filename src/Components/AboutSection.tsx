@@ -1,16 +1,8 @@
-"use client";
-import  { useTransition, useState } from "react";
-
-import TabButton from "./TabButton";
-import {Image} from '@nextui-org/react'
-import Setup from '../assets/images/setup.jpg'
-
-const TAB_DATA = [
+const SECTION_DATA = [
     {
         title: "Skills",
-        id: "skills",
         content: (
-            <ul className="list-disc pl-2">
+            <ul className="space-y-2">
                 <li>Node.js</li>
                 <li>C#</li>
                 <li>MySQL</li>
@@ -24,9 +16,8 @@ const TAB_DATA = [
     },
     {
         title: "Education",
-        id: "education",
         content: (
-            <ul className="list-disc pl-2">
+            <ul className="space-y-2">
                 <li>AP Hogeschool Antwerpen</li>
                 <li>Thomas More Geel</li>
             </ul>
@@ -34,82 +25,49 @@ const TAB_DATA = [
     },
     {
         title: "Personal",
-        id: "personal",
         content: (
-            <ul className="list-disc pl-2">
+            <ul className="space-y-2">
                 <li>Music listening and playing</li>
                 <li>Staying fit and healthy</li>
             </ul>
         ),
-
-        },
-            {
+    },
+    {
         title: "Future",
-        id: "future",
         content: (
-            <ul className="list-disc pl-2">
+            <ul className="space-y-2">
                 <li>Working abroad</li>
                 <li>Potential master education / research into AI</li>
             </ul>
         ),
-
-        },
+    },
 ]
+
 const AboutSection = () => {
-    const [tab, setTab] = useState("skills");
-    const [_, startTransition] = useTransition(); 
-
-
-    const handleTabChange = (id: string) => {
-        startTransition(() => {
-          setTab(id);
-        });
-      };
-
-
     return (
-        <section  id="about">
-            <div className="md:grid md:grid-cols-2 gap-8 items-center py-8 px-4 xl:gap-16 sm:py-16 xl:px-16">
-                <Image src={Setup} width={500} height={500}/>
-                <div className="mt-4 md:mt-0 text-left flex flex-col h-full">
-                    <h2 className="text-4xl font-bold mb-4">About Me</h2>
-                    <p className="text-base lg:text-lg">
+        <section id="about" className="py-12 px-4">
+            <div className="max-w-6xl mx-auto text-center">
+                <div className="mb-16 max-w-3xl mx-auto">
+                    <h2 className="text-4xl font-bold mb-6 text-emerald-500">About Me</h2>
+                    <p className="text-lg lg:text-xl text-default-600 leading-relaxed">
                         I am a student at Thomas More in Geel, Belgium. I have a great interest in full stack programming. Choosing to further my studies into AI after graduating as a programmer was a natural follow up that aligned well with my interests in the future of IT.
                     </p>
-                    <div className="flex flex-row justify-start mt-8">
-                        <TabButton
-                            selectTab={() => handleTabChange("skills")}
-                            active={tab === "skills"}
-                        >
-                            {" "}
-                            Skills{" "}
-                        </TabButton>
-                        <TabButton
-                            selectTab={() => handleTabChange("education")}
-                            active={tab === "education"}
-                        >
-                            {" "}
-                            Education{" "}
-                        </TabButton>
-                        <TabButton
-                            selectTab={() => handleTabChange("personal")}
-                            active={tab === "personal"}
-                        >
-                            {" "}
-                            Personal{" "}
-                        </TabButton>
-                        <TabButton
-                            selectTab={() => handleTabChange("future")}
-                            active={tab === " future"}
-                        >
-                            {" "}
-                            Future{" "}
-                        </TabButton>
+                </div>
 
-                    </div>
-                    <div className="mt-8">
-                    {TAB_DATA.find((t) => t.id === tab)?.content}
-                    </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                    {SECTION_DATA.map((section, index) => (
+                        <div 
+                            key={index} 
+                            className="p-8 rounded-3xl border-2 border-emerald-100 dark:border-emerald-900/30 bg-emerald-50/30 dark:bg-emerald-900/10 hover:border-emerald-400 transition-all duration-300 flex flex-col items-center text-center"
+                        >
+                            <h3 className="text-2xl font-bold mb-6 text-emerald-600 dark:text-emerald-400">
+                                {section.title}
+                            </h3>
+                            <div className="text-default-700 dark:text-default-400 text-lg">
+                                {section.content}
+                            </div>
+                        </div>
+                    ))}
                 </div>
             </div>
         </section>

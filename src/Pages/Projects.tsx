@@ -43,6 +43,16 @@ const projectsData = [
         tag: ["All", "Web"],
         gitUrl: "https://github.com/FrederikFeyen/academictest"
     }
+    ,
+    {
+        id: 5,
+        title: "Skills 2 Project ",
+        description: "/",
+        image: SEPSI,
+        tag: ["All", "Web"],
+        gitUrl: "https://github.com/FrederikFeyen/academictest"
+    }
+    
 
 ];
 
