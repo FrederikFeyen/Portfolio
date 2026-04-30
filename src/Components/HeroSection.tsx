@@ -64,7 +64,7 @@ const HeroSection: FunctionComponent<HeroSectionProps> = ({ showDownloadButton, 
                     </div>
 
                     <p className={`text-default-600 mb-10 leading-relaxed mx-auto max-w-3xl ${isHomePage ? 'text-xl lg:text-3xl' : 'text-lg lg:text-xl'}`}>
-                        Welcome on my portfolio site! Feel free to have a look around and <NavLink to={"/Contact"} className="underline font-bold text-emerald-500 hover:text-emerald-600 transition-colors">
+                        Welcome to my portfolio site! Feel free to have a look around and <NavLink to={"/Contact"} className="underline font-bold text-emerald-500 hover:text-emerald-600 transition-colors">
                             contact me here
                         </NavLink> with any questions.
                     </p>

@@ -11,6 +11,9 @@ const SECTION_DATA = [
                 <li>React</li>
                 <li>HUGO</li>
                 <li>Markdown</li>
+                <li>Team Leader</li>
+                <li>Agile</li>
+                <li>C2 English</li>
             </ul>
         ),
     },
@@ -29,6 +32,8 @@ const SECTION_DATA = [
             <ul className="space-y-2">
                 <li>Music listening and playing</li>
                 <li>Staying fit and healthy</li>
+                <li>Meeting with and keeping contact with international friends.</li>
+
             </ul>
         ),
     },
@@ -36,8 +41,8 @@ const SECTION_DATA = [
         title: "Future",
         content: (
             <ul className="space-y-2">
-                <li>Working abroad</li>
-                <li>Potential master education / research into AI</li>
+                <li>After doing my Erasmus internship in Portugal, I'm very interested in working and living abroad, especially because I really enjoy working with people from different cultures.</li>
+                <li>Due to the uncertain job market, I'm exploring the possibility of doing a Master's degree abroad to potentially work in research into AI, as a career in coding seems less likely than ever.</li>
             </ul>
         ),
     },
@@ -50,7 +55,7 @@ const AboutSection = () => {
                 <div className="mb-16 max-w-3xl mx-auto">
                     <h2 className="text-4xl font-bold mb-6 text-emerald-500">About Me</h2>
                     <p className="text-lg lg:text-xl text-default-600 leading-relaxed">
-                        I am a student at Thomas More in Geel, Belgium. I have a great interest in full stack programming. Choosing to further my studies into AI after graduating as a programmer was a natural follow up that aligned well with my interests in the future of IT.
+                        I am a student at Thomas More in Geel, Belgium. I have a great interest in full-stack programming. Choosing to further my studies into AI after graduating as a programmer was a natural follow-up that aligned well with my interests in the future of IT.
                     </p>
                 </div>
 

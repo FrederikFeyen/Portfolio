@@ -17,7 +17,7 @@ const EmailSection = () => {
                 {/* Larger, centered description */}
                 <p className="text-xl lg:text-3xl text-default-600 mb-12 leading-relaxed max-w-2xl mx-auto">
                     I'm always open to new opportunities, collaborations, or just a friendly chat. 
-                    Feel free to reach out!
+                    Feel free to reach out via LinkedIn or email!
                 </p>
 
                 {/* Contact Card */}
